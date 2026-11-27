@@ -1,0 +1,12 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Personal work logs - created automatically on first run
+*.xlsx
+~$*.xlsx
+
+.claude/
+.vscode/

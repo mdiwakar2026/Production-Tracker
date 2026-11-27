@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Risk Management Production Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Credit Risk Management<br><span>Production Tracker</span></h1>
+            <div class="clock" id="live-clock">00:00:00</div>
+        </header>
+
+        <main class="tracker-card">
+            <div class="status-indicator">
+                <span class="dot" id="status-dot"></span>
+                <span id="status-text">Idling</span>
+            </div>
+
+            <div class="timer-display" id="elapsed-time">
+                00:00:00
+            </div>
+
+            <div class="input-group">
+                <label for="task-comment">Activity Comment</label>
+                <textarea id="task-comment" placeholder="What are you working on? e.g., Analyzing credit risk for portfolio X..." rows="3"></textarea>
+            </div>
+
+            <div class="action-buttons">
+                <button id="toggle-btn" class="start-btn">
+                    <span class="btn-text">Start Timer</span>
+                </button>
+            </div>
+            
+            <div id="log-output" class="hidden">
+                <p><strong>Start Time:</strong> <span id="log-start">-</span></p>
+                <p><strong>End Time:</strong> <span id="log-end">-</span></p>
+            </div>
+        </main>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
